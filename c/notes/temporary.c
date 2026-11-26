@@ -1,21 +1,17 @@
 #include <stdio.h>
+#include <string.h>
 
 int main() {
-    // READ A FILE
 
-    FILE *pFile = fopen("file handling/temp/1.txt", "r");
+    char name[20] = "";
 
-    char buffer[1024] = {0};
+    printf("name: ");
+    fgets(name, sizeof(name), stdin);
 
-    if (pFile == NULL) {
-        printf("There was an error opening the file !");
-    }
+    printf("Hello %s", name);
+    printf("How are you doing ");
+    puts(name);
 
-    while (fgets(buffer, sizeof(buffer), pFile) != NULL) {
-        printf("%s", buffer);
-    }
-
-    fclose(pFile);
 
     return 0;
 }
