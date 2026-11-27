@@ -3,15 +3,15 @@
 
 int main() {
 
-    char name[20] = "";
+    FILE *pFile = fopen("file handling/temp/output.txt", "w");
 
-    printf("name: ");
-    fgets(name, sizeof(name), stdin);
+    if (pFile == NULL) {
+        printf("File didnt open");
+    }
 
-    printf("Hello %s", name);
-    printf("How are you doing ");
-    puts(name);
+    fprintf(pFile, "%s", "Shubhanshu");
 
+    fclose(pFile);
 
     return 0;
 }

@@ -14,9 +14,9 @@ while True:
                 break
 
         if is_palindrome:
-            print("Number is palindrome")
+            print("text is palindrome")
         else:
-            print("Number is not palindrome")
+            print("text is not palindrome")
         break
 
     else:
