@@ -1,7 +1,5 @@
 import datetime
 
-from sympy.printing.octave import print_octave_code
-
 date = datetime.date(2025,8,10)              # year/month/date
 today = datetime.date.today()               # today's date
 
