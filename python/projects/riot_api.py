@@ -3,17 +3,7 @@ import json
 import requests
 from dotenv import load_dotenv
 
-load_dotenv()
-
-API_KEY = os.getenv("HENRIK_API_KEY")
-BASE_URL = "https://api.henrikdev.xyz/valorant/"
-HEADERS = {"Authorization": API_KEY}
-
-# IGN = input("IGN : ")
-IGN = "Darky#UwUwU"
-IGN = IGN.split("#")
-
-def get_mmr():
+def get_mmr(BASE_URL, API_KEY, IGN, HEADERS):
     url = f"{BASE_URL}v3/mmr/ap/pc/{IGN[0]}/{IGN[1]}"
     res = requests.get(url, headers=HEADERS)
     res.raise_for_status()
@@ -35,4 +25,23 @@ def get_mmr():
 
         print(f"season: {season[i].get("season").get("short")} [{season[i].get("act_rank").get("name")}] |matches: {season[i].get("games")} || wins: {season[i].get("wins")}|  {suffix}")
 
-get_mmr()
+def get_last_match():
+    pass
+
+
+def main():
+    load_dotenv()
+
+    API_KEY = os.getenv("HENRIK_API_KEY")
+    BASE_URL = "https://api.henrikdev.xyz/valorant/"
+    HEADERS = {"Authorization": API_KEY}
+
+    # IGN = input("IGN : ")
+    IGN = "Darky#UwUwU"
+    IGN = IGN.split("#")
+
+
+    get_mmr(BASE_URL, API_KEY, IGN, HEADERS)
+
+if __name__ == "__main__":
+    main()
