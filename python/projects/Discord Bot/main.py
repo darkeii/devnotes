@@ -2,6 +2,7 @@ def main():
     import os
     import discord
     import random
+    import asyncio
     from itertools import cycle
     from discord.ext import commands, tasks
     from dotenv import load_dotenv
@@ -21,6 +22,7 @@ def main():
     async def on_ready():
         print("success: Bot is connected to Discord")
         change_status.start()
+
 
     @client.command()
     async def ping(ctx):
