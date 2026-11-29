@@ -1,11 +1,13 @@
+import os
+import discord
+import random
+from itertools import cycle
+from discord.ext import commands, tasks
+from dotenv import load_dotenv
+
+from riot_api import get_match_by_id, get_last_match, get_mmr
+
 def main():
-    import os
-    import discord
-    import random
-    import asyncio
-    from itertools import cycle
-    from discord.ext import commands, tasks
-    from dotenv import load_dotenv
 
     load_dotenv()
     TOKEN= os.getenv("DISCORD_TOKEN")
@@ -41,6 +43,15 @@ def main():
     async def spin(ctx, *, items):
         item_list = items.split(",")
         await ctx.send(random.choice(item_list))
+
+    @client.command()
+    async def matchid(ctx, *, match_id):
+        API_KEY = os.getenv("HENRIK_API_KEY")
+        BASE_URL = "https://api.henrikdev.xyz/valorant/"
+        HEADERS = {"Authorization": API_KEY}
+
+        result = get_match_by_id(BASE_URL, HEADERS, match_id)
+        await ctx.send(f"```ansi\n{result}\n```")
 
 
 
