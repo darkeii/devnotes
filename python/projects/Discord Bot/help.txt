@@ -1,6 +1,0 @@
-```
-ping: Bot latency
-toss: coin flip
-spin: picks one random item. example = <!spin 1,2,3,4>
-greet: greetings !
-```
