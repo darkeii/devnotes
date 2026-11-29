@@ -25,9 +25,9 @@ async def on_ready():
     change_status.start()
 
 async def load():
-    for filename in os.listdir("./cogs"):
+    for filename in os.listdir("./cogs"):       # os.listdir("./cogs") : returns a list of all files and folders inside ./cogs
         if filename.endswith(".py"):
-            await client.load_extension(f"cogs.{filename[:-3]}")
+            await client.load_extension(f"cogs.{filename[:-3]}")        # Slicing last 3 letter of the file : valorant.py to "valorant" in os.listdir("./cogs")
             print(f"{filename[:-3]} is loaded.")
 
 async def main():
