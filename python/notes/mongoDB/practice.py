@@ -1,5 +1,9 @@
 from pymongo import MongoClient
 
+# "Local" is a database server
+# "test" is a database stored inside the database server
+# "users" is a collection inside the database "test"
+
 client = MongoClient("mongodb://127.0.0.1:27017/")      # connected to our database server
 
 db = client["test"]         # selects the database named "test" inside pour database server
@@ -37,3 +41,26 @@ for doc in users.find({"games": "Terraria"}):           # it gives a list of dat
 
 # print(list(user))       # printing keys of user dict as a list
 # print(list(user.values()))      #printing values of user dict as a list
+
+def update_data():
+    users.update_one({"name": "josh"},
+                     {"$set": {"name": "kobra",
+                               "age": 20}
+                      })
+
+    name = users.find_one({"games": "pubgpc"}).get("name")
+
+    users.update_many({"games": "pubgpc"},                  # will first check the filter.. it will
+                      {"$set": {"name": f"pubg player ({name})",
+                                "games": "Pubg PC"}
+                       })
+
+
+# for key, value in users["name"]():
+    # print(f"{key} : {value}")
+
+all_users = list(users.find({}))        # this was all the registered data will be made into a list
+print(all_users)
+
+
+update_data()
