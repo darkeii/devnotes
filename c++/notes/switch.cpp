@@ -39,9 +39,9 @@ int main() {
             std::cout << "Today is sunday" << std::endl;
         }
         break;
-
-
-
+	    default: {
+	        std::cout << "Invalid" << std::endl;
+	    }
     }
 
     return 0;
