@@ -13,3 +13,4 @@ class Solution:
 
 Solution.reverseDegree("c")
 
+print("hello")
