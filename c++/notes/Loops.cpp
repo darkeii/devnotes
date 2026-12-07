@@ -1,5 +1,7 @@
 #include <iostream>
 
+const size_t COUNT{5};      // use constants instead of hardcoding the iterables
+
 int main() {
 
     unsigned x;     // defining a variable this way gives it a garbage value
@@ -17,7 +19,17 @@ int main() {
     for ( ; j < 5 ; ++j)
         std::cout << j << "Well" << std::endl;
 
-    std::cout << j << std::endl;
+    std::cout << j << std::endl << std::endl;
+
+    for (size_t k{}; k < COUNT ; k++)
+        std::cout << k << ". Hiee!!" << std::endl;
+
+
+    unsigned int i {};
+    while (i < COUNT) {
+        std::cout << i << std::endl;
+        i++;
+    }
 
     return 0;
 }
