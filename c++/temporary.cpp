@@ -1,13 +1,13 @@
 #include <iostream>
 
 int main() {
-    int x{8};
-    int y{9};
 
-    auto max {(x > y)? 3 : 'a'};
+    double x{};
 
-    std::cout << sizeof(max) << std::endl;
-    std::cout << max << std::endl;
+    std::cin >> x;
+    std::cout << "Number: " << x;
+    std::cout << "Error: " << std::flush;
+
 
     return 0;
 }
