@@ -36,12 +36,12 @@ int main() {
             if (std::cin.fail() || std::cin.peek() != '\n') {
                 std::cin.clear();
                 std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
-                std::cout << "\033[31mPlease select a valid opttion (1-4 or 0 to exit)\033[0m\n";
+                std::cout << "\033[31mPlease select a valid option (1-4 or 0 to exit)\033[0m\n";
             }
             else if (option <= 4 && option >= 0)
                 option_valid = true;
             else
-                std::cout << "\033[31mPlease select a valid opttion (1-4 or 0 to exit)\033[0m\n";
+                std::cout << "\033[31mPlease select a valid option (1-4 or 0 to exit)\033[0m\n";
 
         }while (!option_valid);
 
@@ -63,7 +63,7 @@ int main() {
                         std::cout << "\033[31mplease enter an integer !\033[0m\n";
                     }
                     else {
-                        std::cout << std::left << std::showbase << std::uppercase;;
+                        std::cout << std::left << std::showbase << std::uppercase;
 
                         std::cout << std::setw(n) << "Decimal" << ": " << integer << std::endl;
                         std::cout << std::setw(n) << "Hexadecimal" << ": " << std::hex << integer << std::endl;
@@ -82,7 +82,8 @@ int main() {
                 char flipped{};
                 std::cout << "-------- ASCII & Cipher Tool --------\n";
                 std::cout << "Enter a word: ";
-                std::cin >> word;
+                std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');     // the std::cin >> option; will leave a \n in the input buffer... and it will be
+                std::getline(std::cin, word);                                            // caught by this getline(), and the variable will be word = '\n'.
 
                 for (auto c: word) {
                     if (c >= 'a' && c <= 'z')
@@ -144,10 +145,27 @@ int main() {
                         std::cout << std::setw(15) << "Ceil"        << std::setw(15) << std::fixed << ceil  << std::setw(15) << std::scientific << ceil  << std::setw(15) << std::endl;
                         std::cout << "-----------------------------------------------------\n";
 
+                        std::cout << std::defaultfloat << std::setprecision(6);
                     }
                 }
             }
+            break;
+
+            case type_inspector: {
+                std::cout << std::left;
+                std::cout << std::setw(15) << "Type" << std::setw(15) << "Bytes" << std::setw(15) << "Min/Lowest" << std::setw(15) << "Max" << std::setw(15) << std::endl;
+                std::cout << "-----------------------------------------------------\n";
+                std::cout << std::setw(15) << "char"   << std::setw(15) << sizeof(char)   << std::setw(15) << (int)std::numeric_limits<char>::lowest() << std::setw(15) << (int)std::numeric_limits<char>::max() << std::endl;
+                std::cout << std::setw(15) << "int"    << std::setw(15) << sizeof(int)    << std::setw(15) << std::numeric_limits<int>::lowest()       << std::setw(15) << std::numeric_limits<int>::max()       << std::endl;
+                std::cout << std::setw(15) << "double" << std::setw(15) << sizeof(double) << std::setw(15) << std::numeric_limits<double>::lowest()    << std::setw(15) << std::numeric_limits<double>::max()    << std::endl;
+                std::cout << "-----------------------------------------------------\n";
+            }
+            break;
         }
     }
+
+    // exiting after 0 is selected as option...
+    std::cout << "\n\033[34mexiting...\033[0m" <<std::endl;
+
     return 0;
 }
