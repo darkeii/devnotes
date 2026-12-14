@@ -1,26 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="icon" type="image/jpg" href="media/albanauric.jpg">
-	<title>Document</title>
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" type="image/jpg" href="media/albanauric.jpg" />
+        <title>Document</title>
+    </head>
+    <body>
+        <form action="index.php" method="post" enctype="multipart/form-data">       <!-- multipart/form-data : breaks big files in chunks then recieved chunks on the server side are built again to form the original file.-->
+            <label for="username">username:</label>
+            <input
+                type="text"
+                id="username"
+                placeholder="username"
+                minlength="3"
+                maxlength="15"
+            />
+            <br />
+            <label for="password">password:</label>
+            <input type="text" id="password" placeholder="password" />
+            <br />
+            <label for="email">e-mail:</label>
+            <input type="email" id="email" placeholder="example@domain" />
+            <br />
+            <label for="phone">phone #:</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="123-456-7890"
+                pattern="[0-9]{10}"
+            />
+            <br />
+            <label for="date">DOB:</label>
+            <input type="date" id="date" placeholder="DD/MM/YYYY" />
+            <br />
+            <label for="quantity">quantity</label>
+            <input type="number" id="quantity" min="0" max="20" value="1" />
+            <br />
 
-    <form action="index.php" method="post">
+            <!--Radio buttons-->
+            <label for="title">title:</label>
 
-        <label for="username">username:</label>
-        <input type="text" id="username" placeholder="username" minlength="3" maxlength="15" required>
-        <br>
-        <label for="password">password</label>
-        <input type="text" id="password" placeholder="password">
-        <br>
-        <input type="submit">
-        <br>
-        <input type="reset">
-        
-    </form>
-    
-</body>
+            <label for="Mr">Mr.</label>
+            <input type="radio" id="Mr" value="Mr" name="title" />
+            <label for="Ms">Ms.</label>
+            <input type="radio" id="Ms" value="Ms" name="title" />
+            <label for="PhD">PhD.</label>
+            <input type="radio" id="PhD" value="PhD" name="title" />
+            <br />
+            <!--Option select (drop down)-->
+
+            <label for="payment">Payment:</label>
+            <select id="payment">
+                <option value="visa">Visa</option>
+                <option value="mastercard">Mastercard</option>
+                <option value="giftcard">giftcard</option>
+            </select>
+            <br>
+
+            <!--checkbox-->
+
+            <label for="sub">Subscribe</label>
+            <input type="checkbox" id="subscribe">
+            <br>
+
+            <!--Text box-->
+                
+            <label for="comment">comment:</label>
+            <textarea id="comment" rows="3" cols="25" placeholder="Write a review"></textarea>
+            <br>
+            
+            <!--uploading a file by user-->
+            
+            <label for="file">file:</label>
+            <input type="file" id="file" accept="image/png , image/jpeg">           <!-- accept tag restricts the user from uploading any random files -->
+            
+            <br />
+            <input type="submit" />
+            <br />
+            <input type="reset" />
+        </form>
+    </body>
 </html>
