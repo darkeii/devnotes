@@ -1,0 +1,80 @@
+body {
+    background-color: #090909;
+}
+
+h2 {
+    color: navajowhite;
+    font-family: sans-serif;
+    font-size: 50px;
+}
+
+p {
+    color: blanchedalmond;
+    font-family: sans-serif;
+    font-size: 1.1em;
+}
+
+#p1 {
+    color: lightsalmon;
+}
+#p2 {
+    color: lime;
+}
+#p3 {
+    color: pink;
+}
+
+.h2para {
+    color: orangered;
+}
+
+#img1 {
+    margin: 10px;
+    float: left;
+}
+
+#img2 {
+    margin: 10px;
+    float: right;
+}
+
+#div1 {
+    border: 2px blanchedalmond solid;
+    display: flow-root;
+}
+
+#div2 {
+    border: 2px blanchedalmond solid;
+    height: 100px;
+    width: 1024px;
+    overflow: auto;
+}
+
+#div2ptag {
+    margin: 10px;
+}
+
+#div3 {
+    margin-top: 20px;
+    background-color: red;
+}
+
+#sp1 {
+    background-color: skyblue;
+}
+
+#div4 {
+    display: block;
+    height: 200px;
+    width: 200px;
+    margin-top: 10px;
+    background-color: red;
+}
+
+#sp2 {
+    display: block;
+    height: 200px;
+    width: 200px;
+    background-color: skyblue;
+}
+
