@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" type="image/jpg" href="images/cart.png" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Login</title>
+    </head>
+    <body>
+        <main>
+            <div class="full_logo">
+                <img id="logo" src="images/full_logo.png" alt="nova logo" />
+            </div>
+
+            <div class="panel">
+                <!------------------------------->
+                <div class="bar">
+                    <h2 id="login" class="active">Login</h2>
+                    <h2 id="register">Sign up</h2>
+                </div>
+                <!-------------------------------->
+                <div class="largebox">
+                    <div id="loginbox">
+                        <form class="form">
+                            <input
+                                type="text"
+                                id="username"
+                                placeholder="username"
+                                required
+                            />
+                            <input
+                                type="text"
+                                id="password"
+                                placeholder="password"
+                                required
+                            />
+                            <button type="submit" id="submit">Log In</button>
+
+                            <div id="checkbox">
+                                <input type="checkbox" id="rememberme" />
+                                <label for="rememberme">Remember me</label>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="register" id="registerbox">
+                        <div id="ball"></div>
+                    </div>
+                </div>
+                <!-------------------------------->
+            </div>
+        </main>
+
+        <footer></footer>
+    </body>
+</html>

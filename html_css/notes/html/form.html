@@ -7,7 +7,8 @@
         <title>Document</title>
     </head>
     <body>
-        <form action="index.php" method="post" enctype="multipart/form-data">       <!-- multipart/form-data : breaks big files in chunks then recieved chunks on the server side are built again to form the original file.-->
+        <form action="index.php" method="post" enctype="multipart/form-data">
+            <!-- multipart/form-data : breaks big files in chunks then recieved chunks on the server side are built again to form the original file.-->
             <label for="username">username:</label>
             <input
                 type="text"
@@ -56,25 +57,31 @@
                 <option value="mastercard">Mastercard</option>
                 <option value="giftcard">giftcard</option>
             </select>
-            <br>
+            <br />
 
             <!--checkbox-->
 
             <label for="sub">Subscribe</label>
-            <input type="checkbox" id="subscribe">
-            <br>
+            <input type="checkbox" id="subscribe" />
+            <br />
 
             <!--Text box-->
-                
+
             <label for="comment">comment:</label>
-            <textarea id="comment" rows="3" cols="25" placeholder="Write a review"></textarea>
-            <br>
-            
+            <textarea
+                id="comment"
+                rows="3"
+                cols="25"
+                placeholder="Write a review"
+            ></textarea>
+            <br />
+
             <!--uploading a file by user-->
-            
+
             <label for="file">file:</label>
-            <input type="file" id="file" accept="image/png , image/jpeg">           <!-- accept tag restricts the user from uploading any random files -->
-            
+            <input type="file" id="file" accept="image/png , image/jpeg" />
+            <!-- accept tag restricts the user from uploading any random files -->
+
             <br />
             <input type="submit" />
             <br />
