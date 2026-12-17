@@ -1,0 +1,224 @@
+body {
+    margin: 0;
+    background-color: hsl(0, 0%, 2%);
+}
+
+main {
+    background-color: hsl(0, 0%, 5%);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    width: auto;
+    height: 80vh;
+    color: navajowhite;
+    margin-top: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+footer {
+    background-color: hsl(100, 4%, 8%);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    width: auto;
+    height: 17.8vh;
+    color: navajowhite;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.full_logo {
+    width: 200px;
+    height: 100px;
+    overflow: hidden;
+}
+
+.full_logo #logo {
+    width: 150%;
+    transform: translate(-15%, -30%);
+}
+
+.panel {
+    background-color: hsl(100, 4%, 15%);
+    position: absolute;
+    border-radius: 20px;
+    top: 15%;
+    left: 22%;
+    width: 56%;
+    height: 60%;
+    overflow: hidden;
+}
+
+.bar {
+    text-align: center;
+    border-bottom: solid 0.1px white;
+}
+
+.bar h2 {
+    /*background-color: pink;*/
+    margin: 0;
+    padding-top: 10px;
+    padding-bottom: 15px;
+    display: inline-block;
+}
+
+.panel #login {
+    padding-right: 350px;
+    padding-left: 208px;
+}
+.panel #register {
+    border-left: solid 0.1px white;
+    padding-left: 160px;
+    padding-right: 208px;
+}
+
+.panel .largebox {
+    height: 52.9vh;
+}
+
+.panel .largebox div {
+    display: inline-block;
+}
+
+.panel .largebox #loginbox {
+    position: absolute;
+    /*background-color: pink;*/
+    width: 34.5%;
+    height: 100%;
+    padding-right: 250px;
+}
+.panel .largebox #registerbox {
+    position: absolute;
+    right: 0;
+    width: 29.5%;
+    height: 100%;
+    border-left: solid 0.1px white;
+    /*background-color: hotpink;*/
+    border-left: solid 0.1px white;
+    padding-left: 130px;
+}
+
+input[type="text"],
+input[type="password"] {
+    border-radius: 9px;
+    width: 50%;
+    padding: 12px 30px;
+    font-family: Sans sans-serif;
+    font-size: 16px;
+    color: whitesmoke;
+    background-color: hsl(216, 100%, 5%);
+    opacity: 80%;
+}
+
+#username {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+}
+
+#password {
+    position: absolute;
+    top: 33%;
+    left: 10%;
+}
+
+#checkbox {
+    position: absolute;
+    /*background-color: pink;*/
+    font-family: sans-serif;
+    font-size: 16px;
+    top: 45%;
+    left: 10%;
+}
+
+#submit {
+    position: absolute;
+    border-radius: 10px;
+    padding-right: 25px;
+    padding-left: 25px;
+    padding-top: 12.5px;
+    padding-bottom: 12.5px;
+    background-color: steelblue;
+    font-family: sans-serif;
+    font-weight: 500;
+    top: 60%;
+    left: 33%;
+}
+
+#submit:hover {
+    background-color: skyblue;
+    cursor: pointer;
+}
+
+#registerbox {
+    background-color: black;
+    position: absolute;
+    overflow: hidden;
+}
+
+#registerbox div {
+    position: absolute;
+    background-color: white;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    bottom: 90px;
+    left: 180px;
+}
+
+#ball {
+    animation-name: jumping;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+    animation-timing-function: cubic-bezier(0.78, 0.03, 0.22, 0.97);
+}
+
+@keyframes jumping {
+    to {
+        transform: translateY(-400px);
+    }
+}
+
+footer .icons {
+    position: absolute;
+    font-size: 3em;
+}
+
+.fa-instagram {
+    left: 25%;
+    top: 85%;
+}
+
+.fa-youtube {
+    left: 47%;
+    top: 85%;
+}
+
+.fa-discord {
+    left: 70%;
+    top: 85%;
+}
+
+footer a {
+    text-decoration: none;
+    color: hsl(36, 100%, 84%);
+}
+
+footer a:hover {
+    color: hsl(36, 100%, 95%);
+}
+
+.active {
+    background-color: black;
+}
+
+.bar h2:not(.active):hover {
+    background-color: hsl(0, 0%, 10%);
+    cursor: pointer;
+}
+
+.bar h2:not(.active) a {
+    text-decoration: none;
+    color: navajowhite;
+}

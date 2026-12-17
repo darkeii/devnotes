@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="icon" type="image/jpg" href="images/cart.png" />
         <link rel="stylesheet" href="style.css" />
+        <script src="https://kit.fontawesome.com/d24491de63.js" crossorigin="anonymous"></script>
         <title>Login</title>
     </head>
     <body>
@@ -17,7 +18,7 @@
                 <!------------------------------->
                 <div class="bar">
                     <h2 id="login" class="active">Login</h2>
-                    <h2 id="register">Sign up</h2>
+                    <h2 id="register"><a href="register.html">Sign up</a></h2>
                 </div>
                 <!-------------------------------->
                 <div class="largebox">
@@ -35,12 +36,13 @@
                                 placeholder="password"
                                 required
                             />
-                            <button type="submit" id="submit">Log In</button>
 
                             <div id="checkbox">
                                 <input type="checkbox" id="rememberme" />
                                 <label for="rememberme">Remember me</label>
                             </div>
+                            
+                            <button type="submit" id="submit"><b>Log In</b></button>
                         </form>
                     </div>
                     <div class="register" id="registerbox">
@@ -51,6 +53,10 @@
             </div>
         </main>
 
-        <footer></footer>
+        <footer>
+            <a href="https://instagram.com"><i class="fa-brands fa-instagram icons"></i></a>
+            <a href="https://youtube.com"><i class="fa-brands fa-youtube icons"></i></a>
+            <a href="https://discord.com"><i class="fa-brands fa-discord icons"></i></a>
+        </footer>
     </body>
 </html>

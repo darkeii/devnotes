@@ -56,18 +56,20 @@ footer {
 
 .bar h2 {
     /*background-color: pink;*/
+    margin: 0;
+    padding-top: 10px;
+    padding-bottom: 15px;
     display: inline-block;
-    align-items: center;
 }
 
 .panel #login {
     padding-right: 350px;
-    padding-left: 190px;
+    padding-left: 208px;
 }
 .panel #register {
     border-left: solid 0.1px white;
     padding-left: 160px;
-    padding-right: 190px;
+    padding-right: 208px;
 }
 
 .panel .largebox {
@@ -136,8 +138,16 @@ input[type="password"] {
     padding-left: 25px;
     padding-top: 12.5px;
     padding-bottom: 12.5px;
+    background-color: steelblue;
+    font-family: sans-serif;
+    font-weight: 500;
     top: 60%;
     left: 33%;
+}
+
+#submit:hover {
+    background-color: skyblue;
+    cursor: pointer;
 }
 
 #registerbox {
@@ -168,4 +178,47 @@ input[type="password"] {
     to {
         transform: translateY(-400px);
     }
+}
+
+footer .icons {
+    position: absolute;
+    font-size: 3em;
+}
+
+.fa-instagram {
+    left: 25%;
+    top: 85%;
+}
+
+.fa-youtube {
+    left: 47%;
+    top: 85%;
+}
+
+.fa-discord {
+    left: 70%;
+    top: 85%;
+}
+
+footer a {
+    text-decoration: none;
+    color: hsl(36, 100%, 84%);
+}
+
+footer a:hover {
+    color: hsl(36, 100%, 95%);
+}
+
+.active {
+    background-color: black;
+}
+
+.bar h2:not(.active):hover {
+    background-color: hsl(0, 0%, 10%);
+    cursor: pointer;
+}
+
+.bar h2:not(.active) a {
+    text-decoration: none;
+    color: navajowhite;
 }
