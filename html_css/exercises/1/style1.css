@@ -58,18 +58,19 @@ footer {
     /*background-color: pink;*/
     margin: 0;
     padding-top: 10px;
+    /*background-color: pink;*/
     padding-bottom: 15px;
     display: inline-block;
 }
 
 .panel #login {
-    padding-right: 350px;
-    padding-left: 208px;
+    padding-right: 208px;
+    padding-left: 177px;
 }
 .panel #register {
     border-left: solid 0.1px white;
-    padding-left: 160px;
-    padding-right: 208px;
+    padding-left: 270px;
+    padding-right: 267px;
 }
 
 .panel .largebox {
@@ -82,19 +83,20 @@ footer {
 
 .panel .largebox #loginbox {
     position: absolute;
+    transform: translateX(450px);
     /*background-color: pink;*/
+    border-left: solid 0.1px white;
     width: 34.5%;
     height: 100%;
     padding-right: 250px;
 }
 .panel .largebox #registerbox {
     position: absolute;
+    transform: translateX(-623.6px);
     right: 0;
     width: 29.5%;
     height: 100%;
-    border-left: solid 0.1px white;
     /*background-color: hotpink;*/
-    border-left: solid 0.1px white;
     padding-left: 130px;
 }
 
